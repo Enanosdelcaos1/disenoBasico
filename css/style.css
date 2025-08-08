@@ -1,0 +1,32 @@
+
+
+
+img{
+    width: 100%;
+    max-width: 500px;
+
+    
+}
+.circulo{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.704);
+    border-radius: 50%;
+    /*posicionamiento intern0*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+/*posicion de capas*/
+    position: relative;
+    top: -75px;
+    left: calc(50% - 75px);
+    
+    color: rgb(23, 120, 23);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-transform: uppercase;
+
+}
+
+
